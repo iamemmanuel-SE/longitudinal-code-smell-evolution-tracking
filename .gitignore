@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Database
+*.db
+
+# Reports (optional)
+reports/*.csv
+
+# Streamlit secrets
+.streamlit/secrets.toml

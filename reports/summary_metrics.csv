@@ -1,0 +1,10 @@
+Metric,Value
+Total Releases,27
+Total Smell Records,6880
+Total Unique Instances,321
+Persistent Instances,312
+Transient Instances,9
+Recurring Instances,17
+Total Recurrence Events,17
+Max Recurrence Count,1
+Average Lifespan,16.01

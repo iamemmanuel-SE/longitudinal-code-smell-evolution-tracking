@@ -1,0 +1,322 @@
+instance_id,instance_key,rule_id,file_path,first_release,last_release,lifespan
+33627,javascript:S4138::lib/commands/search.js::line::40,javascript:S4138,lib/commands/search.js,474,477,4
+33628,javascript:S3504::lib/commands/search.js::line::40,javascript:S3504,lib/commands/search.js,474,477,4
+33629,javascript:S3504::lib/commands/search.js::line::41,javascript:S3504,lib/commands/search.js,474,477,4
+33630,javascript:S3504::lib/result.js::line::124,javascript:S3504,lib/result.js,474,480,7
+33631,javascript:S3504::node-red-admin.js::line::41,javascript:S3504,node-red-admin.js,474,474,1
+33632,javascript:S3504::node-red-admin.js::line::59,javascript:S3504,node-red-admin.js,474,474,1
+33633,javascript:S3776::lib/result.js::msg::refactor this function to reduce its cognitive complexity from <num> to the <num> allowed.,javascript:S3776,lib/result.js,474,500,27
+33634,"javascript:S3504::lib/commands/install.js::msg::unexpected var, use let or const instead.",javascript:S3504,lib/commands/install.js,474,500,27
+33635,"javascript:S3504::lib/index.js::msg::unexpected var, use let or const instead.",javascript:S3504,lib/index.js,474,500,27
+33636,javascript:S3358::lib/result.js::msg::extract this nested ternary operation into an independent statement.,javascript:S3358,lib/result.js,474,500,27
+33637,"javascript:S3504::lib/result.js::msg::unexpected var, use let or const instead.",javascript:S3504,lib/result.js,474,500,27
+33638,javascript:S1481::lib/commands/search.js::msg::remove the declaration of the unused 'n' variable.,javascript:S1481,lib/commands/search.js,474,500,27
+33639,"javascript:S1854::lib/commands/search.js::msg::remove this useless assignment to variable ""n"".",javascript:S1854,lib/commands/search.js,474,500,27
+33640,javascript:S3504::lib/commands/search.js::line::38,javascript:S3504,lib/commands/search.js,474,500,27
+33641,javascript:S3504::lib/commands/search.js::line::39,javascript:S3504,lib/commands/search.js,474,500,26
+33642,javascript:S3504::lib/commands/login.js::line::21,javascript:S3504,lib/commands/login.js,474,477,4
+33643,"javascript:S3504::lib/commands/search.js::msg::unexpected var, use let or const instead.",javascript:S3504,lib/commands/search.js,474,500,27
+33644,javascript:S4138::lib/commands/search.js::msg::expected a `for-of` loop instead of a `for` loop with this simple iteration.,javascript:S4138,lib/commands/search.js,474,500,27
+33645,javascript:S3504::lib/commands/search.js::line::19,javascript:S3504,lib/commands/search.js,474,477,4
+33646,javascript:S3504::lib/commands/search.js::line::37,javascript:S3504,lib/commands/search.js,474,500,27
+33647,javascript:S3504::lib/request.js::line::17,javascript:S3504,lib/request.js,474,477,4
+33648,javascript:S3504::lib/request.js::line::18,javascript:S3504,lib/request.js,474,477,4
+33649,javascript:S3504::lib/request.js::line::19,javascript:S3504,lib/request.js,474,477,4
+33650,javascript:S3776::lib/request.js::line::25,javascript:S3776,lib/request.js,474,477,4
+33651,javascript:S3504::lib/request.js::line::64,javascript:S3504,lib/request.js,474,477,4
+33652,javascript:S3504::lib/result.js::line::19,javascript:S3504,lib/result.js,474,480,7
+33653,javascript:S3358::lib/result.js::line::58,javascript:S3358,lib/result.js,474,477,4
+33654,javascript:S3504::lib/result.js::line::83,javascript:S3504,lib/result.js,474,477,4
+33655,javascript:S3358::lib/result.js::line::83,javascript:S3358,lib/result.js,474,477,4
+33656,"javascript:S3504::node-red-admin.js::msg::unexpected var, use let or const instead.",javascript:S3504,node-red-admin.js,474,500,27
+33657,javascript:S3504::node-red-admin.js::line::18,javascript:S3504,node-red-admin.js,474,477,4
+33658,javascript:S3504::node-red-admin.js::line::19,javascript:S3504,node-red-admin.js,474,477,4
+33659,javascript:S3504::node-red-admin.js::line::20,javascript:S3504,node-red-admin.js,474,477,4
+33660,javascript:S3504::node-red-admin.js::line::21,javascript:S3504,node-red-admin.js,474,477,4
+33661,javascript:S3504::node-red-admin.js::line::22,javascript:S3504,node-red-admin.js,474,477,4
+33662,javascript:S3504::node-red-admin.js::line::24,javascript:S3504,node-red-admin.js,474,477,4
+33663,javascript:S3504::node-red-admin.js::line::26,javascript:S3504,node-red-admin.js,474,477,4
+33664,javascript:S3504::test/lib/commands/disable_spec.js::line::21,javascript:S3504,test/lib/commands/disable_spec.js,474,478,5
+33665,javascript:S3504::test/lib/commands/enable_spec.js::line::21,javascript:S3504,test/lib/commands/enable_spec.js,474,478,5
+33666,javascript:S3504::test/lib/commands/info_spec.js::line::21,javascript:S3504,test/lib/commands/info_spec.js,474,478,5
+33667,javascript:S3504::test/lib/commands/install_spec.js::line::21,javascript:S3504,test/lib/commands/install_spec.js,474,478,5
+33668,javascript:S3504::test/lib/commands/list_spec.js::line::21,javascript:S3504,test/lib/commands/list_spec.js,474,500,27
+33669,javascript:S3504::test/lib/commands/login_spec.js::line::23,javascript:S3504,test/lib/commands/login_spec.js,474,477,4
+33670,javascript:S3504::test/lib/commands/remove_spec.js::line::21,javascript:S3504,test/lib/commands/remove_spec.js,474,478,5
+33671,javascript:S3504::test/lib/commands/result_helper.js::line::16,javascript:S3504,test/lib/commands/result_helper.js,474,500,27
+33672,javascript:S3504::test/lib/commands/search_spec.js::line::21,javascript:S3504,test/lib/commands/search_spec.js,474,477,4
+33673,javascript:S3504::test/lib/commands/search_spec.js::line::23,javascript:S3504,test/lib/commands/search_spec.js,474,500,27
+33674,javascript:S3504::test/lib/commands/target_spec.js::line::21,javascript:S3504,test/lib/commands/target_spec.js,474,478,5
+33675,javascript:S3800::lib/commands/init/index.js::msg::refactor this function to always return the same type.,javascript:S3800,lib/commands/init/index.js,474,500,27
+33676,javascript:S125::lib/commands/init/index.js::msg::remove this commented out code.,javascript:S125,lib/commands/init/index.js,474,500,27
+33677,javascript:S3776::lib/commands/search.js::line::21,javascript:S3776,lib/commands/search.js,474,477,4
+33678,javascript:S3776::lib/result.js::line::63,javascript:S3776,lib/result.js,474,477,4
+33679,javascript:S4138::lib/result.js::line::81,javascript:S4138,lib/result.js,474,477,4
+33680,"javascript:S3504::lib/commands/projects.js::msg::unexpected var, use let or const instead.",javascript:S3504,lib/commands/projects.js,474,477,4
+33681,javascript:S3504::lib/commands/search.js::line::17,javascript:S3504,lib/commands/search.js,474,500,27
+33682,javascript:S3504::lib/config.js::line::20,javascript:S3504,lib/config.js,474,500,27
+33683,javascript:S3776::lib/request.js::msg::refactor this function to reduce its cognitive complexity from <num> to the <num> allowed.,javascript:S3776,lib/request.js,474,500,27
+33684,"javascript:S3504::lib/request.js::msg::unexpected var, use let or const instead.",javascript:S3504,lib/request.js,474,500,27
+33685,"javascript:S3504::test/lib/commands/search_spec.js::msg::unexpected var, use let or const instead.",javascript:S3504,test/lib/commands/search_spec.js,474,500,27
+33686,"javascript:S3504::test/lib/request_spec.js::msg::unexpected var, use let or const instead.",javascript:S3504,test/lib/request_spec.js,474,477,4
+33687,javascript:S3504::test/lib/request_spec.js::line::20,javascript:S3504,test/lib/request_spec.js,474,500,27
+33688,"javascript:S3504::lib/commands/hash.js::msg::unexpected var, use let or const instead.",javascript:S3504,lib/commands/hash.js,474,500,27
+33689,"javascript:S2703::lib/commands/hash.js::msg::add the ""let"", ""const"" or ""var"" keyword to this declaration of ""bcrypt"" to make it explicit.",javascript:S2703,lib/commands/hash.js,474,500,27
+33690,"javascript:S3504::test/lib/commands/hash_spec.js::msg::unexpected var, use let or const instead.",javascript:S3504,test/lib/commands/hash_spec.js,474,500,27
+33691,"javascript:S2703::test/lib/commands/hash_spec.js::msg::add the ""let"", ""const"" or ""var"" keyword to this declaration of ""bcrypt"" to make it explicit.",javascript:S2703,test/lib/commands/hash_spec.js,474,500,27
+33692,javascript:S3504::test/lib/commands/login_spec.js::line::51,javascript:S3504,test/lib/commands/login_spec.js,474,477,4
+33693,javascript:S3504::test/lib/commands/login_spec.js::line::77,javascript:S3504,test/lib/commands/login_spec.js,474,477,4
+33694,javascript:S3504::test/lib/commands/login_spec.js::line::88,javascript:S3504,test/lib/commands/login_spec.js,474,477,4
+33695,javascript:S3504::test/lib/commands/login_spec.js::line::99,javascript:S3504,test/lib/commands/login_spec.js,474,477,4
+33696,javascript:S3504::test/lib/commands/login_spec.js::line::114,javascript:S3504,test/lib/commands/login_spec.js,474,500,9
+33697,javascript:S3504::lib/commands/login.js::line::17,javascript:S3504,lib/commands/login.js,474,500,27
+33698,javascript:S3504::lib/commands/login.js::line::19,javascript:S3504,lib/commands/login.js,474,500,27
+33699,javascript:S3504::lib/prompt.js::line::17,javascript:S3504,lib/prompt.js,474,500,27
+33700,javascript:S3504::test/lib/commands/login_spec.js::line::17,javascript:S3504,test/lib/commands/login_spec.js,474,500,27
+33701,javascript:S3504::test/lib/commands/login_spec.js::line::19,javascript:S3504,test/lib/commands/login_spec.js,474,500,27
+33702,javascript:S3504::test/lib/commands/login_spec.js::line::21,javascript:S3504,test/lib/commands/login_spec.js,474,500,27
+33703,javascript:S3504::test/lib/commands/login_spec.js::line::22,javascript:S3504,test/lib/commands/login_spec.js,474,500,27
+33704,javascript:S3504::test/lib/commands/login_spec.js::line::26,javascript:S3504,test/lib/commands/login_spec.js,474,500,27
+33705,javascript:S3504::test/lib/commands/login_spec.js::line::27,javascript:S3504,test/lib/commands/login_spec.js,474,477,4
+33706,javascript:S3504::test/lib/commands/login_spec.js::line::28,javascript:S3504,test/lib/commands/login_spec.js,474,477,4
+33707,javascript:S3504::lib/commands/disable.js::line::17,javascript:S3504,lib/commands/disable.js,474,500,27
+33708,javascript:S3504::lib/commands/enable.js::line::17,javascript:S3504,lib/commands/enable.js,474,500,27
+33709,javascript:S3504::lib/commands/info.js::line::17,javascript:S3504,lib/commands/info.js,474,500,27
+33710,javascript:S3504::lib/commands/install.js::line::17,javascript:S3504,lib/commands/install.js,474,500,27
+33711,javascript:S3504::lib/commands/list.js::line::17,javascript:S3504,lib/commands/list.js,474,500,27
+33712,javascript:S3504::lib/commands/remove.js::line::17,javascript:S3504,lib/commands/remove.js,474,500,27
+33713,javascript:S3504::lib/request.js::line::23,javascript:S3504,lib/request.js,474,477,4
+33714,javascript:S3504::test/lib/commands/disable_spec.js::line::17,javascript:S3504,test/lib/commands/disable_spec.js,474,500,27
+33715,javascript:S3504::test/lib/commands/disable_spec.js::line::19,javascript:S3504,test/lib/commands/disable_spec.js,474,500,27
+33716,javascript:S3504::test/lib/commands/disable_spec.js::line::20,javascript:S3504,test/lib/commands/disable_spec.js,474,500,27
+33717,javascript:S3504::test/lib/commands/disable_spec.js::line::23,javascript:S3504,test/lib/commands/disable_spec.js,474,500,27
+33718,javascript:S3504::test/lib/commands/disable_spec.js::line::24,javascript:S3504,test/lib/commands/disable_spec.js,474,478,5
+33719,javascript:S3504::test/lib/commands/disable_spec.js::line::35,javascript:S3504,test/lib/commands/disable_spec.js,474,478,5
+33720,javascript:S3504::test/lib/commands/enable_spec.js::line::17,javascript:S3504,test/lib/commands/enable_spec.js,474,500,27
+33721,javascript:S3504::test/lib/commands/enable_spec.js::line::19,javascript:S3504,test/lib/commands/enable_spec.js,474,500,27
+33722,javascript:S3504::test/lib/commands/enable_spec.js::line::20,javascript:S3504,test/lib/commands/enable_spec.js,474,500,27
+33723,javascript:S3504::test/lib/commands/enable_spec.js::line::23,javascript:S3504,test/lib/commands/enable_spec.js,474,500,27
+33724,javascript:S3504::test/lib/commands/enable_spec.js::line::24,javascript:S3504,test/lib/commands/enable_spec.js,474,478,5
+33725,javascript:S3504::test/lib/commands/enable_spec.js::line::35,javascript:S3504,test/lib/commands/enable_spec.js,474,478,5
+33726,"javascript:S1854::test/lib/commands/info_spec.js::msg::remove this useless assignment to variable ""error"".",javascript:S1854,test/lib/commands/info_spec.js,474,482,9
+33727,javascript:S3504::test/lib/commands/info_spec.js::line::17,javascript:S3504,test/lib/commands/info_spec.js,474,500,27
+33728,javascript:S3504::test/lib/commands/info_spec.js::line::19,javascript:S3504,test/lib/commands/info_spec.js,474,500,27
+33729,javascript:S3504::test/lib/commands/info_spec.js::line::20,javascript:S3504,test/lib/commands/info_spec.js,474,500,27
+33730,javascript:S3504::test/lib/commands/info_spec.js::line::23,javascript:S3504,test/lib/commands/info_spec.js,474,500,27
+33731,javascript:S3504::test/lib/commands/info_spec.js::line::24,javascript:S3504,test/lib/commands/info_spec.js,474,478,5
+33732,javascript:S3504::test/lib/commands/info_spec.js::line::35,javascript:S3504,test/lib/commands/info_spec.js,474,478,5
+33733,javascript:S3504::test/lib/commands/info_spec.js::line::55,javascript:S3504,test/lib/commands/info_spec.js,474,478,5
+33734,javascript:S3504::test/lib/commands/install_spec.js::line::17,javascript:S3504,test/lib/commands/install_spec.js,474,500,27
+33735,javascript:S3504::test/lib/commands/install_spec.js::line::19,javascript:S3504,test/lib/commands/install_spec.js,474,500,27
+33736,javascript:S3504::test/lib/commands/install_spec.js::line::20,javascript:S3504,test/lib/commands/install_spec.js,474,500,27
+33737,javascript:S3504::test/lib/commands/install_spec.js::line::23,javascript:S3504,test/lib/commands/install_spec.js,474,500,27
+33738,javascript:S3504::test/lib/commands/install_spec.js::line::24,javascript:S3504,test/lib/commands/install_spec.js,474,478,5
+33739,javascript:S3504::test/lib/commands/install_spec.js::line::35,javascript:S3504,test/lib/commands/install_spec.js,474,478,5
+33740,javascript:S3504::test/lib/commands/list_spec.js::line::17,javascript:S3504,test/lib/commands/list_spec.js,474,500,27
+33741,javascript:S3504::test/lib/commands/list_spec.js::line::19,javascript:S3504,test/lib/commands/list_spec.js,474,500,27
+33742,javascript:S3504::test/lib/commands/list_spec.js::line::20,javascript:S3504,test/lib/commands/list_spec.js,474,500,27
+33743,javascript:S3504::test/lib/commands/list_spec.js::line::23,javascript:S3504,test/lib/commands/list_spec.js,474,478,5
+33744,javascript:S3504::test/lib/commands/list_spec.js::line::24,javascript:S3504,test/lib/commands/list_spec.js,474,478,5
+33745,javascript:S3504::test/lib/commands/list_spec.js::line::33,javascript:S3504,test/lib/commands/list_spec.js,474,478,5
+33746,javascript:S3504::test/lib/commands/remove_spec.js::line::17,javascript:S3504,test/lib/commands/remove_spec.js,474,500,27
+33747,javascript:S3504::test/lib/commands/remove_spec.js::line::19,javascript:S3504,test/lib/commands/remove_spec.js,474,500,27
+33748,javascript:S3504::test/lib/commands/remove_spec.js::line::20,javascript:S3504,test/lib/commands/remove_spec.js,474,500,27
+33749,javascript:S3504::test/lib/commands/remove_spec.js::line::23,javascript:S3504,test/lib/commands/remove_spec.js,474,500,27
+33750,javascript:S3504::test/lib/commands/remove_spec.js::line::24,javascript:S3504,test/lib/commands/remove_spec.js,474,478,5
+33751,javascript:S3504::test/lib/commands/remove_spec.js::line::35,javascript:S3504,test/lib/commands/remove_spec.js,474,478,5
+33752,javascript:S3504::test/lib/commands/result_helper.js::line::17,javascript:S3504,test/lib/commands/result_helper.js,474,500,27
+33753,javascript:S3504::test/lib/commands/result_helper.js::line::18,javascript:S3504,test/lib/commands/result_helper.js,474,480,7
+33754,javascript:S3504::test/lib/commands/search_spec.js::line::17,javascript:S3504,test/lib/commands/search_spec.js,474,500,27
+33755,javascript:S3504::test/lib/commands/search_spec.js::line::19,javascript:S3504,test/lib/commands/search_spec.js,474,500,27
+33756,javascript:S3504::test/lib/commands/search_spec.js::line::20,javascript:S3504,test/lib/commands/search_spec.js,474,500,27
+33757,javascript:S3504::test/lib/commands/search_spec.js::line::24,javascript:S3504,test/lib/commands/search_spec.js,474,477,4
+33758,javascript:S3504::test/lib/commands/target_spec.js::line::17,javascript:S3504,test/lib/commands/target_spec.js,474,500,27
+33759,javascript:S3504::test/lib/commands/target_spec.js::line::19,javascript:S3504,test/lib/commands/target_spec.js,474,500,27
+33760,javascript:S3504::test/lib/commands/target_spec.js::line::20,javascript:S3504,test/lib/commands/target_spec.js,474,500,27
+33761,javascript:S3504::test/lib/commands/target_spec.js::line::23,javascript:S3504,test/lib/commands/target_spec.js,474,478,5
+33762,javascript:S3504::test/lib/commands/target_spec.js::line::25,javascript:S3504,test/lib/commands/target_spec.js,474,478,5
+33763,javascript:S3504::test/lib/commands/target_spec.js::line::28,javascript:S3504,test/lib/commands/target_spec.js,474,478,5
+33764,javascript:S3504::test/lib/request_spec.js::line::224,javascript:S3504,test/lib/request_spec.js,474,477,4
+33765,javascript:S125::test/node-red-admin_spec.js::line::17,javascript:S125,test/node-red-admin_spec.js,474,500,27
+33766,javascript:S3504::test/lib/result_spec.js::line::17,javascript:S3504,test/lib/result_spec.js,474,500,27
+33767,javascript:S3504::lib/commands/login.js::line::18,javascript:S3504,lib/commands/login.js,474,500,27
+33768,javascript:S3504::lib/config.js::line::53,javascript:S3504,lib/config.js,474,477,4
+33769,javascript:S3504::lib/commands/disable.js::line::20,javascript:S3504,lib/commands/disable.js,474,500,27
+33770,javascript:S3504::lib/commands/enable.js::line::20,javascript:S3504,lib/commands/enable.js,474,500,27
+33771,javascript:S3504::lib/commands/info.js::line::20,javascript:S3504,lib/commands/info.js,474,500,27
+33772,javascript:S3504::lib/commands/install.js::line::20,javascript:S3504,lib/commands/install.js,474,500,27
+33773,javascript:S3504::lib/commands/remove.js::line::20,javascript:S3504,lib/commands/remove.js,474,500,27
+33774,javascript:S3504::lib/commands/search.js::line::22,javascript:S3504,lib/commands/search.js,474,477,4
+33775,javascript:S3504::lib/commands/search.js::line::27,javascript:S3504,lib/commands/search.js,474,477,4
+33776,javascript:S3504::lib/commands/target.js::line::17,javascript:S3504,lib/commands/target.js,474,500,27
+33777,javascript:S3504::lib/commands/target.js::line::20,javascript:S3504,lib/commands/target.js,474,482,9
+33778,javascript:S3504::lib/config.js::line::22,javascript:S3504,lib/config.js,474,500,27
+33779,javascript:S3504::lib/config.js::line::23,javascript:S3504,lib/config.js,474,477,4
+33780,javascript:S3504::lib/result.js::line::17,javascript:S3504,lib/result.js,474,500,27
+33781,javascript:S3504::lib/result.js::line::18,javascript:S3504,lib/result.js,474,500,27
+33782,javascript:S3504::lib/result.js::line::30,javascript:S3504,lib/result.js,474,477,4
+33783,javascript:S3504::lib/result.js::line::52,javascript:S3504,lib/result.js,474,477,4
+33784,javascript:S3504::lib/result.js::line::68,javascript:S3504,lib/result.js,474,477,4
+33785,javascript:S3504::lib/result.js::line::69,javascript:S3504,lib/result.js,474,477,4
+33786,javascript:S3504::lib/result.js::line::78,javascript:S3504,lib/result.js,474,477,4
+33787,javascript:S3504::lib/result.js::line::81,javascript:S3504,lib/result.js,474,477,4
+33788,javascript:S3504::lib/result.js::line::82,javascript:S3504,lib/result.js,474,477,4
+33789,javascript:S3504::lib/result.js::line::84,javascript:S3504,lib/result.js,474,477,4
+33790,javascript:S3504::lib/result.js::line::86,javascript:S3504,lib/result.js,474,500,27
+33791,javascript:S3504::lib/result.js::line::87,javascript:S3504,lib/result.js,474,500,25
+33792,javascript:S3504::test/lib/request_spec.js::line::22,javascript:S3504,test/lib/request_spec.js,474,500,27
+33793,javascript:S3504::test/lib/config_spec.js::line::17,javascript:S3504,test/lib/config_spec.js,474,500,27
+33794,javascript:S3504::test/lib/config_spec.js::line::18,javascript:S3504,test/lib/config_spec.js,474,500,27
+33795,javascript:S3504::test/lib/config_spec.js::line::19,javascript:S3504,test/lib/config_spec.js,474,484,11
+33796,javascript:S3504::test/lib/config_spec.js::line::21,javascript:S3504,test/lib/config_spec.js,474,484,11
+33797,javascript:S3504::test/lib/request_spec.js::line::17,javascript:S3504,test/lib/request_spec.js,474,500,27
+33798,javascript:S3504::test/lib/request_spec.js::line::18,javascript:S3504,test/lib/request_spec.js,474,500,27
+33799,javascript:S3504::test/lib/request_spec.js::line::19,javascript:S3504,test/lib/request_spec.js,474,500,27
+33800,javascript:S3504::test/lib/request_spec.js::line::23,javascript:S3504,test/lib/request_spec.js,474,500,27
+33801,javascript:S3504::lib/config.js::line::17,javascript:S3504,lib/config.js,474,500,27
+33802,javascript:S3504::lib/config.js::line::18,javascript:S3504,lib/config.js,474,500,27
+33803,javascript:S3504::lib/config.js::line::25,javascript:S3504,lib/config.js,474,477,4
+33804,javascript:S3504::lib/request.js::line::38,javascript:S3504,lib/request.js,474,477,4
+33805,javascript:S3504::node-red-admin.js::line::42,javascript:S3504,node-red-admin.js,475,477,3
+33806,javascript:S3504::node-red-admin.js::line::62,javascript:S3504,node-red-admin.js,475,477,3
+33807,javascript:S3504::lib/commands/hash.js::line::17,javascript:S3504,lib/commands/hash.js,475,500,26
+33808,javascript:S3504::lib/commands/hash.js::line::18,javascript:S3504,lib/commands/hash.js,475,477,3
+33809,javascript:S2703::lib/commands/hash.js::line::19,javascript:S2703,lib/commands/hash.js,475,477,3
+33810,javascript:S3504::test/lib/commands/hash_spec.js::line::17,javascript:S3504,test/lib/commands/hash_spec.js,475,500,26
+33811,javascript:S3504::test/lib/commands/hash_spec.js::line::19,javascript:S3504,test/lib/commands/hash_spec.js,475,500,26
+33812,javascript:S3504::test/lib/commands/hash_spec.js::line::21,javascript:S3504,test/lib/commands/hash_spec.js,475,500,26
+33813,javascript:S3504::test/lib/commands/hash_spec.js::line::22,javascript:S3504,test/lib/commands/hash_spec.js,475,500,26
+33814,javascript:S3504::test/lib/commands/hash_spec.js::line::23,javascript:S3504,test/lib/commands/hash_spec.js,475,478,4
+33815,javascript:S3504::test/lib/commands/hash_spec.js::line::26,javascript:S3504,test/lib/commands/hash_spec.js,475,478,4
+33816,javascript:S2703::test/lib/commands/hash_spec.js::line::27,javascript:S2703,test/lib/commands/hash_spec.js,475,478,4
+33817,javascript:S3504::test/lib/commands/hash_spec.js::line::30,javascript:S3504,test/lib/commands/hash_spec.js,475,478,4
+33818,javascript:S3504::test/lib/commands/hash_spec.js::line::44,javascript:S3504,test/lib/commands/hash_spec.js,475,478,4
+33819,javascript:S1481::lib/commands/search.js::line::41,javascript:S1481,lib/commands/search.js,477,477,1
+33820,javascript:S1854::lib/commands/search.js::line::41,javascript:S1854,lib/commands/search.js,477,477,1
+33821,javascript:S3504::lib/commands/search.js::line::42,javascript:S3504,lib/commands/search.js,477,477,1
+33822,javascript:S3504::lib/commands/search.js::line::43,javascript:S3504,lib/commands/search.js,477,477,1
+33823,javascript:S1481::lib/commands/search.js::line::37,javascript:S1481,lib/commands/search.js,478,481,4
+33824,javascript:S1854::lib/commands/search.js::line::37,javascript:S1854,lib/commands/search.js,478,481,4
+33825,javascript:S4138::lib/commands/search.js::line::36,javascript:S4138,lib/commands/search.js,478,500,23
+33826,javascript:S3504::lib/commands/search.js::line::36,javascript:S3504,lib/commands/search.js,478,500,23
+33827,javascript:S3358::lib/result.js::line::72,javascript:S3358,lib/result.js,478,500,21
+33828,javascript:S3504::lib/result.js::line::101,javascript:S3504,lib/result.js,478,500,23
+33829,javascript:S3358::lib/result.js::line::101,javascript:S3358,lib/result.js,478,500,21
+33830,javascript:S3504::lib/result.js::line::164,javascript:S3504,lib/result.js,478,480,3
+33831,javascript:S3504::lib/commands/search.js::line::34,javascript:S3504,lib/commands/search.js,478,500,23
+33832,"javascript:S3504::lib/commands/login.js::msg::unexpected var, use let or const instead.",javascript:S3504,lib/commands/login.js,478,500,23
+33833,"javascript:S3504::test/lib/commands/login_spec.js::msg::unexpected var, use let or const instead.",javascript:S3504,test/lib/commands/login_spec.js,478,500,23
+33834,javascript:S3776::lib/commands/search.js::line::19,javascript:S3776,lib/commands/search.js,478,500,23
+33835,javascript:S3776::lib/result.js::line::77,javascript:S3776,lib/result.js,478,500,21
+33836,javascript:S4138::lib/result.js::line::99,javascript:S4138,lib/result.js,478,500,21
+33837,javascript:S3504::lib/commands/projects.js::line::17,javascript:S3504,lib/commands/projects.js,478,500,23
+33838,javascript:S3504::lib/commands/search.js::line::33,javascript:S3504,lib/commands/search.js,478,500,23
+33839,javascript:S3504::lib/index.js::line::17,javascript:S3504,lib/index.js,478,500,23
+33840,javascript:S3504::lib/index.js::line::18,javascript:S3504,lib/index.js,478,480,3
+33841,javascript:S3504::lib/index.js::line::20,javascript:S3504,lib/index.js,478,480,3
+33842,javascript:S3504::lib/index.js::line::36,javascript:S3504,lib/index.js,478,500,18
+33843,javascript:S3504::lib/index.js::line::56,javascript:S3504,lib/index.js,478,485,8
+33844,javascript:S3504::lib/index.js::line::57,javascript:S3504,lib/index.js,478,485,5
+33845,javascript:S3504::lib/index.js::line::59,javascript:S3504,lib/index.js,478,500,20
+33846,javascript:S3776::lib/request.js::line::21,javascript:S3776,lib/request.js,478,500,23
+33847,javascript:S3504::lib/request.js::line::59,javascript:S3504,lib/request.js,478,500,23
+33848,javascript:S3504::lib/request.js::line::63,javascript:S3504,lib/request.js,478,500,23
+33849,javascript:S3504::lib/result.js::line::21,javascript:S3504,lib/result.js,478,500,21
+33850,javascript:S3504::test/lib/commands/search_spec.js::line::22,javascript:S3504,test/lib/commands/search_spec.js,478,500,23
+33851,javascript:S3504::test/lib/request_spec.js::line::123,javascript:S3504,test/lib/request_spec.js,478,500,23
+33852,javascript:S3504::test/lib/request_spec.js::line::143,javascript:S3504,test/lib/request_spec.js,478,500,23
+33853,javascript:S2703::lib/commands/hash.js::line::18,javascript:S2703,lib/commands/hash.js,478,500,23
+33854,javascript:S3504::test/lib/commands/login_spec.js::line::49,javascript:S3504,test/lib/commands/login_spec.js,478,500,23
+33855,javascript:S3504::test/lib/commands/login_spec.js::line::75,javascript:S3504,test/lib/commands/login_spec.js,478,495,18
+33856,javascript:S3504::test/lib/commands/login_spec.js::line::86,javascript:S3504,test/lib/commands/login_spec.js,478,495,18
+33857,javascript:S3504::test/lib/commands/login_spec.js::line::97,javascript:S3504,test/lib/commands/login_spec.js,478,495,18
+33858,javascript:S3504::test/lib/commands/login_spec.js::line::112,javascript:S3504,test/lib/commands/login_spec.js,478,482,5
+33859,javascript:S3504::test/lib/commands/login_spec.js::line::24,javascript:S3504,test/lib/commands/login_spec.js,478,500,23
+33860,javascript:S3504::test/lib/commands/login_spec.js::line::25,javascript:S3504,test/lib/commands/login_spec.js,478,500,23
+33861,javascript:S3504::lib/request.js::line::22,javascript:S3504,lib/request.js,478,500,23
+33862,javascript:S3504::test/lib/request_spec.js::line::229,javascript:S3504,test/lib/request_spec.js,478,500,23
+33863,javascript:S3504::lib/config.js::line::56,javascript:S3504,lib/config.js,478,500,23
+33864,javascript:S3504::lib/commands/search.js::line::20,javascript:S3504,lib/commands/search.js,478,500,23
+33865,javascript:S3504::lib/commands/search.js::line::25,javascript:S3504,lib/commands/search.js,478,500,23
+33866,javascript:S3504::lib/config.js::line::21,javascript:S3504,lib/config.js,478,500,23
+33867,javascript:S3504::lib/result.js::line::36,javascript:S3504,lib/result.js,478,500,21
+33868,javascript:S3504::lib/result.js::line::66,javascript:S3504,lib/result.js,478,500,21
+33869,javascript:S3504::lib/result.js::line::96,javascript:S3504,lib/result.js,478,500,21
+33870,javascript:S3504::lib/result.js::line::99,javascript:S3504,lib/result.js,478,500,23
+33871,javascript:S3504::lib/result.js::line::100,javascript:S3504,lib/result.js,478,500,23
+33872,javascript:S3504::lib/result.js::line::102,javascript:S3504,lib/result.js,478,500,21
+33873,javascript:S3504::lib/result.js::line::104,javascript:S3504,lib/result.js,478,500,21
+33874,javascript:S3504::lib/result.js::line::105,javascript:S3504,lib/result.js,478,482,5
+33875,javascript:S3504::lib/config.js::line::24,javascript:S3504,lib/config.js,478,500,23
+33876,javascript:S3504::lib/request.js::line::36,javascript:S3504,lib/request.js,478,500,23
+33877,"javascript:S3504::test/lib/commands/disable_spec.js::msg::unexpected var, use let or const instead.",javascript:S3504,test/lib/commands/disable_spec.js,479,500,22
+33878,"javascript:S3504::test/lib/commands/enable_spec.js::msg::unexpected var, use let or const instead.",javascript:S3504,test/lib/commands/enable_spec.js,479,500,22
+33879,"javascript:S3504::test/lib/commands/info_spec.js::msg::unexpected var, use let or const instead.",javascript:S3504,test/lib/commands/info_spec.js,479,500,22
+33880,"javascript:S3504::test/lib/commands/install_spec.js::msg::unexpected var, use let or const instead.",javascript:S3504,test/lib/commands/install_spec.js,479,500,22
+33881,"javascript:S3504::test/lib/commands/list_spec.js::msg::unexpected var, use let or const instead.",javascript:S3504,test/lib/commands/list_spec.js,479,500,22
+33882,"javascript:S3504::test/lib/commands/remove_spec.js::msg::unexpected var, use let or const instead.",javascript:S3504,test/lib/commands/remove_spec.js,479,500,22
+33883,"javascript:S3504::test/lib/commands/target_spec.js::msg::unexpected var, use let or const instead.",javascript:S3504,test/lib/commands/target_spec.js,479,500,22
+33884,javascript:S3504::test/lib/commands/hash_spec.js::line::25,javascript:S3504,test/lib/commands/hash_spec.js,479,500,22
+33885,javascript:S2703::test/lib/commands/hash_spec.js::line::26,javascript:S2703,test/lib/commands/hash_spec.js,479,500,22
+33886,javascript:S3504::test/lib/commands/hash_spec.js::line::29,javascript:S3504,test/lib/commands/hash_spec.js,479,500,22
+33887,javascript:S3504::test/lib/commands/hash_spec.js::line::43,javascript:S3504,test/lib/commands/hash_spec.js,479,495,17
+33888,javascript:S3504::test/lib/commands/disable_spec.js::line::22,javascript:S3504,test/lib/commands/disable_spec.js,479,500,22
+33889,javascript:S3504::test/lib/commands/disable_spec.js::line::34,javascript:S3504,test/lib/commands/disable_spec.js,479,500,22
+33890,javascript:S3504::test/lib/commands/enable_spec.js::line::22,javascript:S3504,test/lib/commands/enable_spec.js,479,500,22
+33891,javascript:S3504::test/lib/commands/enable_spec.js::line::34,javascript:S3504,test/lib/commands/enable_spec.js,479,500,22
+33892,javascript:S3504::test/lib/commands/info_spec.js::line::22,javascript:S3504,test/lib/commands/info_spec.js,479,500,22
+33893,javascript:S3504::test/lib/commands/info_spec.js::line::34,javascript:S3504,test/lib/commands/info_spec.js,479,500,22
+33894,javascript:S3504::test/lib/commands/info_spec.js::line::54,javascript:S3504,test/lib/commands/info_spec.js,479,500,22
+33895,javascript:S3504::test/lib/commands/install_spec.js::line::22,javascript:S3504,test/lib/commands/install_spec.js,479,500,22
+33896,javascript:S3504::test/lib/commands/install_spec.js::line::34,javascript:S3504,test/lib/commands/install_spec.js,479,500,22
+33897,javascript:S3504::test/lib/commands/list_spec.js::line::22,javascript:S3504,test/lib/commands/list_spec.js,479,500,22
+33898,javascript:S3504::test/lib/commands/list_spec.js::line::31,javascript:S3504,test/lib/commands/list_spec.js,479,500,22
+33899,javascript:S3504::test/lib/commands/remove_spec.js::line::22,javascript:S3504,test/lib/commands/remove_spec.js,479,500,22
+33900,javascript:S3504::test/lib/commands/remove_spec.js::line::34,javascript:S3504,test/lib/commands/remove_spec.js,479,500,22
+33901,javascript:S3504::test/lib/commands/target_spec.js::line::22,javascript:S3504,test/lib/commands/target_spec.js,479,500,22
+33902,javascript:S3504::test/lib/commands/target_spec.js::line::24,javascript:S3504,test/lib/commands/target_spec.js,479,500,22
+33903,javascript:S3504::test/lib/commands/target_spec.js::line::27,javascript:S3504,test/lib/commands/target_spec.js,479,500,22
+33904,javascript:S3504::lib/index.js::line::35,javascript:S3504,lib/index.js,481,485,5
+33905,javascript:S3358::lib/result.js::line::71,javascript:S3358,lib/result.js,481,482,2
+33906,javascript:S3358::lib/result.js::line::100,javascript:S3358,lib/result.js,481,482,2
+33907,javascript:S3504::lib/result.js::line::172,javascript:S3504,lib/result.js,481,481,1
+33908,javascript:S3504::lib/result.js::line::125,javascript:S3504,lib/result.js,481,482,2
+33909,javascript:S3504::lib/commands/install.js::line::26,javascript:S3504,lib/commands/install.js,481,500,20
+33910,"javascript:S3504::test/lib/commands/result_helper.js::msg::unexpected var, use let or const instead.",javascript:S3504,test/lib/commands/result_helper.js,481,500,20
+33911,javascript:S3776::lib/result.js::line::76,javascript:S3776,lib/result.js,481,482,2
+33912,javascript:S4138::lib/result.js::line::98,javascript:S4138,lib/result.js,481,482,2
+33913,javascript:S3504::lib/commands/install.js::line::21,javascript:S3504,lib/commands/install.js,481,500,20
+33914,javascript:S3504::lib/commands/install.js::line::27,javascript:S3504,lib/commands/install.js,481,500,20
+33915,javascript:S3504::lib/index.js::line::19,javascript:S3504,lib/index.js,481,500,20
+33916,javascript:S3504::lib/index.js::line::55,javascript:S3504,lib/index.js,481,483,3
+33917,javascript:S3504::lib/index.js::line::58,javascript:S3504,lib/index.js,481,500,18
+33918,javascript:S3504::lib/result.js::line::20,javascript:S3504,lib/result.js,481,482,2
+33919,javascript:S3504::lib/result.js::line::35,javascript:S3504,lib/result.js,481,482,2
+33920,javascript:S3504::lib/result.js::line::65,javascript:S3504,lib/result.js,481,482,2
+33921,javascript:S3504::lib/result.js::line::85,javascript:S3504,lib/result.js,481,482,2
+33922,javascript:S3504::lib/result.js::line::95,javascript:S3504,lib/result.js,481,482,2
+33923,javascript:S3504::lib/result.js::line::98,javascript:S3504,lib/result.js,481,482,2
+33924,javascript:S3504::lib/result.js::line::103,javascript:S3504,lib/result.js,481,482,2
+33925,javascript:S3776::lib/result.js::line::151,javascript:S3776,lib/result.js,482,482,1
+33926,javascript:S3504::lib/result.js::line::192,javascript:S3504,lib/result.js,482,482,1
+33927,javascript:S3776::lib/result.js::line::152,javascript:S3776,lib/result.js,483,500,18
+33928,javascript:S3504::lib/result.js::line::197,javascript:S3504,lib/result.js,483,500,18
+33929,javascript:S3504::lib/result.js::line::126,javascript:S3504,lib/result.js,483,500,18
+33930,javascript:S3504::lib/result.js::line::185,javascript:S3504,lib/result.js,483,500,18
+33931,javascript:S3504::test/lib/commands/login_spec.js::line::111,javascript:S3504,test/lib/commands/login_spec.js,483,495,13
+33932,javascript:S1854::test/lib/commands/info_spec.js::line::60,javascript:S1854,test/lib/commands/info_spec.js,483,500,18
+33933,javascript:S3504::lib/commands/target.js::line::21,javascript:S3504,lib/commands/target.js,483,500,18
+33934,javascript:S3504::lib/result.js::line::106,javascript:S3504,lib/result.js,483,500,18
+33935,javascript:S3504::test/lib/config_spec.js::line::20,javascript:S3504,test/lib/config_spec.js,485,500,16
+33936,javascript:S3504::test/lib/config_spec.js::line::22,javascript:S3504,test/lib/config_spec.js,485,500,16
+33937,javascript:S3800::lib/commands/init/index.js::line::103,javascript:S3800,lib/commands/init/index.js,486,497,12
+33938,javascript:S3800::lib/commands/init/index.js::line::109,javascript:S3800,lib/commands/init/index.js,486,497,12
+33939,javascript:S125::lib/commands/init/index.js::line::206,javascript:S125,lib/commands/init/index.js,486,497,12
+33940,javascript:S3504::lib/index.js::line::61,javascript:S3504,lib/index.js,486,500,15
+33941,javascript:S3504::test/lib/commands/hash_spec.js::line::41,javascript:S3504,test/lib/commands/hash_spec.js,496,500,5
+33942,javascript:S3504::test/lib/commands/login_spec.js::line::78,javascript:S3504,test/lib/commands/login_spec.js,496,500,5
+33943,javascript:S3504::test/lib/commands/login_spec.js::line::89,javascript:S3504,test/lib/commands/login_spec.js,496,500,5
+33944,javascript:S3504::test/lib/commands/login_spec.js::line::100,javascript:S3504,test/lib/commands/login_spec.js,496,500,5
+33945,javascript:S3800::lib/commands/init/index.js::line::127,javascript:S3800,lib/commands/init/index.js,498,500,3
+33946,javascript:S3800::lib/commands/init/index.js::line::133,javascript:S3800,lib/commands/init/index.js,498,500,3
+33947,javascript:S125::lib/commands/init/index.js::line::230,javascript:S125,lib/commands/init/index.js,498,500,3
